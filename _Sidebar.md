@@ -20,7 +20,7 @@
 ### Miscellaneous
 [Base Contents]  
 [Items](https://github.com/Provismet/Provi-Origins/wiki/Items)  
-[Status Effects]  
+[Status Effects](https://github.com/Provismet/Provi-Origins/wiki/Status-Effects)  
 
 ***
 
