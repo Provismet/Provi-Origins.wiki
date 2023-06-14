@@ -13,7 +13,7 @@
 ***
 
 ### Condition Types
-[Bientity Condition Types]
+[Bientity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Condition-Types)
 
 ***
 
