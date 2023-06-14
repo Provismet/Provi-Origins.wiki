@@ -2,4 +2,4 @@ See the original Origins base contents [here](https://origins.readthedocs.io/en/
 
 ## List
 * [Origins](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
-* [Powers]()
+* [Powers](https://github.com/Provismet/Provi-Origins/wiki/Common-Powers)
