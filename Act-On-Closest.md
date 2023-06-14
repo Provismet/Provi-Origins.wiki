@@ -4,6 +4,10 @@ Performs a bientity action on the closest eligible entity. The entity using this
 
 Type ID: `proviorigins:closest_bientity`
 
+| Note |
+| :--- |
+| The search area for this action is a bounding box centred on the user. The distance from the user to any side of the box is the `distance` variable. Note that the corners of the bounding box are included in the search but exceed the `distance` value. |
+
 ## Fields
 | Field | Type | Default | Description |
 | :---- | :--- | :------ | :---------- |
