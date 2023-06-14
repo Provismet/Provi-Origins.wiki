@@ -8,7 +8,7 @@
 
 ### Action Types
 [Entity Action Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)  
-[Bientity Action Types]  
+[Bientity Action Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Action-Types)  
 
 ***
 
