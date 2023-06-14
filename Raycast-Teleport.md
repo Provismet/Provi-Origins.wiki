@@ -1,4 +1,4 @@
-[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+[Entity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)
 
 Fires a raycast from the entity's looking direction and then teleports the entity to the block that it hits.
 
