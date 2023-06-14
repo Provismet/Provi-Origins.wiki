@@ -25,6 +25,6 @@
 ***
 
 ### Extras
-[Keybindings]  
+[Keybindings](https://github.com/Provismet/Provi-Origins/wiki/Keybindings)  
 [Sprites]  
 [Damage Types]  
