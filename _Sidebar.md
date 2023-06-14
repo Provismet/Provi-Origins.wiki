@@ -1,33 +1,33 @@
-### Provi's Origins Documentation
+## Provi's Origins Documentation
 
 [Home](https://github.com/Provismet/Provi-Origins/wiki)  
 [Addon Guide](https://github.com/Provismet/Provi-Origins/wiki/Addon-Guide)
 
 ***
-### Regular Types
+## Regular Types
 [Power Types](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 ***
 
-### Action Types
+## Action Types
 [Entity Action Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)  
 [Bientity Action Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Action-Types)  
 
 ***
 
-### Condition Types
+## Condition Types
 [Bientity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Condition-Types)
 
 ***
 
-### Miscellaneous
+## Miscellaneous
 [Base Contents](https://github.com/Provismet/Provi-Origins/wiki/Base-Contents)  
 [Items](https://github.com/Provismet/Provi-Origins/wiki/Items)  
 [Status Effects](https://github.com/Provismet/Provi-Origins/wiki/Status-Effects)  
 
 ***
 
-### Extras
+## Extras
 [Keybindings](https://github.com/Provismet/Provi-Origins/wiki/Keybindings)  
 [Sprites](https://github.com/Provismet/Provi-Origins/wiki/Sprites)  
 [Damage Types](https://github.com/Provismet/Provi-Origins/wiki/Damage-Types)  
