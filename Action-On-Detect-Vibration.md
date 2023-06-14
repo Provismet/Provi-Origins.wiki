@@ -13,7 +13,7 @@ Type ID: `proviorigins:action_on_detect_vibration`
 | :--- |
 | The actor is the entity that **created** the vibration. The target is the entity that **detected** the vibration (has this power). |
 
-### Fields
+## Fields
 | Field | Type | Default | Description |
 | :---- | :--- | :------ | :---------- |
 | `range` | [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/) | | How many blocks away vibrations can be detected from. |
@@ -21,7 +21,7 @@ Type ID: `proviorigins:action_on_detect_vibration`
 | `bientity_action` | [Bientity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/) | | The bientity action to be execute in response to the vibration. |
 | `bientity_condition` | [Bientity Condition Type](https://origins.readthedocs.io/en/latest/types/bientity_condition_types/) | _optional_ | If specified the vibration will only be accepted if the bientity condition is fulfilled. |
 
-### Examples
+## Examples
 ```
 {
     "type": "proviorigins:action_on_detect_vibration",
