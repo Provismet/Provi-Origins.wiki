@@ -8,23 +8,23 @@
 
 ### Action Types
 [Entity Action Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)  
-[Bientity Action Types]()  
+[Bientity Action Types]  
 
 ***
 
 ### Condition Types
-[Bientity Condition Types]()
+[Bientity Condition Types]
 
 ***
 
 ### Miscellaneous
-[Base Contents]()  
-[Items]()  
-[Status Effects]()  
+[Base Contents]  
+[Items]  
+[Status Effects]  
 
 ***
 
 ### Extras
-[Keybindings]()  
-[Sprites]()  
-[Damage Types]()  
+[Keybindings]  
+[Sprites]  
+[Damage Types]  
