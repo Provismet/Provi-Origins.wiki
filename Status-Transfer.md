@@ -1,4 +1,4 @@
-[Bientity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
+[Bientity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Action-Types)
 
 Transfers status effects from the actor entity to the target entity. Optionally removing those status effects from the actor or modifying their efficacy on the target.
 
