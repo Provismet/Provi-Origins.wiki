@@ -1,6 +1,6 @@
 The entity action types added by Provi's Origins.  
 
-See the original Origin's entity action types [here](https://origins.readthedocs.io/en/latest/types/entity_action_types/).
+See the original Origins entity action types [here](https://origins.readthedocs.io/en/latest/types/entity_action_types/).
 
 ### Regular Types
 * [Double Jump](https://github.com/Provismet/Provi-Origins/wiki/Double-Jump)
