@@ -1,4 +1,4 @@
-[Entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_condition_types/)
+[Entity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)
 
 Finds the farthest away entity within a given range and then performs a bientity. The entity using this action is **actor** and the found entity is the **target**.
 
