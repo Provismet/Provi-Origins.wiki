@@ -1,3 +1,5 @@
+[Base Contents](https://github.com/Provismet/Provi-Origins/wiki/Base-Contents)
+
 Many powers in Provi's Origins are specific or reliant on aspects of certain origins. This list instead is the _common_ powers, powers that make no assumptions on their origin and can be freely reused without any issue.
 
 ## List of Common Powers
