@@ -4,7 +4,7 @@ Welcome to the Provi's Origins wiki. Provi's Origins is an addon mod for Origins
 Provi's Origins adds a large number of custom power types, conditions, and actions. All the documentation found on this wiki uses the same style as the original [Origins wiki](https://origins.readthedocs.io/en/latest/) and will link back to it where appropriate for ease of use.
 
 ## What does this mod add?
-For specifics, check out the [base contents](https://github.com/Provismet/Provi-Origins/wiki/Base-Contents) page.
+For specifics, check out the pages listed on the sidebar.
 
 In short Provi's Origins adds:
 * A decent number of new and original origins.
