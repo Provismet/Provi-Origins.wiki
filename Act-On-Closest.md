@@ -1,4 +1,4 @@
-[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+[Entity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)
 
 Performs a bientity action on the closest eligible entity. The entity using this action is the **actor** and the found entity is the **target**.
 
