@@ -1,6 +1,7 @@
 ### Provi's Origins Documentation
 
 [Home](https://github.com/Provismet/Provi-Origins/wiki)
+[Addon Guide](https://github.com/Provismet/Provi-Origins/wiki/Addon-Guide)
 
 ***
 ### Regular Types
