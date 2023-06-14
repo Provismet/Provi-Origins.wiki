@@ -1,4 +1,4 @@
-[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+[Entity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)
 
 The action is only compatible with players, attempting to summon clones of non-player entities will log a warning. Summons a clone of the player at their current position. The clone is _tamed_ by the player, shares their skin, will fight for and defend the player, and will follow the player if at a distance.
 
