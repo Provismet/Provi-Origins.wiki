@@ -5,4 +5,4 @@
 * Kraken of Decay
 * [Drakling](https://github.com/Provismet/Provi-Origins/wiki/Drakling-and-Drake)
 * [Jelly Sculk](https://github.com/Provismet/Provi-Origins/wiki/Jelly-Sculk)
-* Splinter
+* [Splinter](https://github.com/Provismet/Provi-Origins/wiki/Splinter)
