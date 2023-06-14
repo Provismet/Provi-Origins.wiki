@@ -1,13 +1,15 @@
+[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+
 Creates a y-axis offset for passengers of the entity that owns the power. Effectively shifting the passenger either up or down.
 
 Type ID: `proviorigins:passenger_height`
 
-### Fields
+## Fields
 | Field | Type | Default | Description |
 | ----- | ---- | ------- | ----------- |
 | `offset` | [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/) | | The distance that the passenger should be shifted by. |
 
-### Examples
+## Examples
 ```
 {
     "type": "proviorigins:passenger_height",
