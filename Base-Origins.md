@@ -2,7 +2,7 @@
 
 ## List of Origins
 * [Lily of the Void](https://github.com/Provismet/Provi-Origins/wiki/Lily-of-the-Void)
-* [Kraken of Decay]()
-* [Drakling]()
-* [Jelly Sculk]()
-* [Splinter]()
+* Kraken of Decay
+* Drakling
+* [Jelly Sculk](https://github.com/Provismet/Provi-Origins/wiki/Jelly-Sculk)
+* Splinter
