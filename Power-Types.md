@@ -1,4 +1,4 @@
-Power Types added by Provi's Origins. Similar to the original Origin's powers, all of these powers except a `condition` field unless explicitly stated otherwise.  
+Power Types added by Provi's Origins. Similar to the original Origin's powers, all of these powers accept a `condition` field unless explicitly stated otherwise.  
 
 See original Origins Power Types [here](https://origins.readthedocs.io/en/latest/types/power_types/).
 
