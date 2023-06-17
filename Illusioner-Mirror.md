@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Creates illusionary copies of an entity, centred on their position. This is very similar to the Illusioner mob.
 
