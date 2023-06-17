@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Prevents the entity from being _accepted_ as a vibration source. In most cases this effectively prevents any vibrations from being detected from the entity's actions. The vibrations still exist, they are simply ignored or lack an owner.
 
