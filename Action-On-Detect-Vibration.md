@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Turns the entity into a vibration listener, activating a bientity action whenever a vibration is received. A vibration particle will fly from the emitting entity to the owner of this power if the vibration is accepted.  
 Standard vibration rules apply: wool and carpet will block vibrations, sneaking entities will also not emit certain vibrations to the power owner.
