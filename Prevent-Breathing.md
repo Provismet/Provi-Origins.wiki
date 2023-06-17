@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Prevents the entity from breathing and damages them with a custom damage type after running out of air.
 
