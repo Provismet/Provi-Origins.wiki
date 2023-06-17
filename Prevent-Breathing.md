@@ -4,6 +4,10 @@ Prevents the entity from breathing and damages them with a custom damage type af
 
 Type ID: `proviorigins:prevent_breathing`
 
+| Note |
+| :--- |
+| _Damage Sources_ have been deprecated as of 1.19.4, this power requires a [_Damage Type_](https://minecraft.fandom.com/wiki/Damage_type) instead. |
+
 ## Fields
 | Field | Type | Default | Description |
 | :---- | :--- | :------ | :---------- |
