@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Creates a y-axis offset for passengers of the entity that owns the power. Effectively shifting the passenger either up or down.
 
