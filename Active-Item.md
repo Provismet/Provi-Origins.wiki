@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 *Uses* and optionally consumes a held item to execute an action. The item may be held in either hand.
 
