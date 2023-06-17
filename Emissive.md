@@ -1,4 +1,4 @@
-[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+[Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 Grants the entity an emissive texture similar to Allays and Glow Squids. The emissive light level is the **minimum** light that the entity will appear at.
 
