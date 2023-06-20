@@ -38,7 +38,7 @@ This example will grant the player the ability to send all of their harmful effe
 If this player had 20 seconds of Poison II and hit another entity, then the player would lose the poison and the target would gain Poison IV for 24 seconds.
 
 
-```
+```json
 "bientity_action": {
     "type": "proviorigins:transfer_status",
     "status_types": ["beneficial"],
