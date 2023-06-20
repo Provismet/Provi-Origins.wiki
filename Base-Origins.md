@@ -6,4 +6,4 @@
 * [Drakling](https://github.com/Provismet/Provi-Origins/wiki/Drakling-and-Drake)
 * [Jelly Sculk](https://github.com/Provismet/Provi-Origins/wiki/Jelly-Sculk)
 * [Splinter](https://github.com/Provismet/Provi-Origins/wiki/Splinter)
-* Faerie Moth
+* [Faerie Moth](https://github.com/Provismet/Provi-Origins/wiki/Faerie-Moth)
