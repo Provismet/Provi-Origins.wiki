@@ -12,7 +12,7 @@ Type ID: `proviorigins:prevent_critical_hits`
 _This power has no special fields, it **does** accept conditions however._
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:prevent_critical_hits"
 }
