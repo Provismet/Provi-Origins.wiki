@@ -13,7 +13,7 @@ Type ID: `proviorigins:illusioner_mirror`
 | `resource` | [Resource Power Type](https://origins.readthedocs.io/en/latest/types/power_types/resource/) or [Cooldown Power Type](https://origins.readthedocs.io/en/latest/types/power_types/cooldown/) | _Optional_ | If present, the distance will be multiplied by the value of the resource. This allows the illusion distance to be variable. |
 
 ## Examples
-```
+```json
 {
     "type": "origins:multiple",
 
