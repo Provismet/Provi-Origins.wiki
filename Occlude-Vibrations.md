@@ -10,3 +10,10 @@ Type ID: `proviorigins:occlude_vibrations`
 
 ## Fields
 _This power has no special fields, it **does** accept conditions however._
+
+## Examples
+```json
+{
+    "type": "proviorigins:occlude_vibrations"
+}
+```
