@@ -10,7 +10,7 @@ Type ID: `proviorigins:emissive`
 | `light` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | | The minimum light level that the entity can appear as. (Maximum of 15 and minimum of 0.) |
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:emissive",
     "light": 15
