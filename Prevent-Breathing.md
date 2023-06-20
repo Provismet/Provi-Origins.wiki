@@ -15,7 +15,7 @@ Type ID: `proviorigins:prevent_breathing`
 | `respect_water_breathing` | [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/) | `true` | If true then the entity will not lose air while they have the water breathing effect. |
 
 ## Example
-```
+```json
 {
     "type": "proviorigins:prevent_breathing",
     "damage_type": "proviorigins:bad_dimension",
