@@ -4,7 +4,7 @@ See the original Origins entity action types [here](https://origins.readthedocs.
 
 ### Regular Types
 * [Double Jump](https://github.com/Provismet/Provi-Origins/wiki/Double-Jump)
-* Particle Ring
+* [Particle Ring](https://github.com/Provismet/Provi-Origins/wiki/Particle-Ring)
 * [Raycast Teleport](https://github.com/Provismet/Provi-Origins/wiki/Raycast-Teleport)
 * [Summon Clone](https://github.com/Provismet/Provi-Origins/wiki/Summon-Clone)
 
