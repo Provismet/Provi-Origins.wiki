@@ -18,7 +18,7 @@ Type ID: `proviorigins:transfer_status`
 | `duration_multiplier` | [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/) | `1.0` | The duration of the effect given to the target is multiplied by this value. |
 
 ## Examples
-```
+```json
 {
     "type": "origins:action_on_hit",
     "bientity_action": {
