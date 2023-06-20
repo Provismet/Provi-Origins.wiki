@@ -8,7 +8,7 @@ Type ID: `proviorigins:teammate`
 _None_
 
 ## Examples
-```
+```json
 "bientity_condition": {
     "type": "proviorigins:teammate"
 }
