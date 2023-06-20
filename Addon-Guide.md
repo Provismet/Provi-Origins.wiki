@@ -15,7 +15,7 @@ If you already have a working workspace set up for an Origins addon, you can add
 modimplementation "com.github.provismet:provi-origins:${project.provi_origins_version}"
 ```
 
-To adjust the version without having to mess with your build.gradle, add the following line anyway in your gradle.properties file:
+To adjust the version without having to mess with your build.gradle, add the following line anywhere in your gradle.properties file:
 ```
 provi_origins_version = <version number>
 ```
