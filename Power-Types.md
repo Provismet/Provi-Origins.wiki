@@ -15,5 +15,5 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 ### Preventing Types
 * [Occulude Vibrations](https://github.com/Provismet/Provi-Origins/wiki/Occlude-Vibrations)
 * [Prevent Breathing](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Breathing)
-* Prevent Critical Hits
+* [Prevent Critical Hits](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Critical-Hits)
 * [Prevent Potion Cloud](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Potion-Cloud)
