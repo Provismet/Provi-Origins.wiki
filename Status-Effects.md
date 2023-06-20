@@ -1,2 +1,4 @@
 ## List of Status Effects
-* [Void Corruption]()
+* [Void Corrupted](https://github.com/Provismet/Provi-Origins/wiki/Void-Corrupted)
+* Illusive
+* Sleep
