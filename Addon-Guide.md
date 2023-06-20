@@ -5,7 +5,8 @@ Provi's Origins uses JitPack to provide its dependency, just like Origins does. 
 ## Datapack Guide
 Follow the guidance on the [Origins wiki](https://origins.readthedocs.io/en/latest/guides/data/define_origin/) on how to get started with making a datapack.
 
-If you want to use anything from Provi's Origins in your Origins datapack, simply remember that this project uses a different namespace, `proviorigins`. As opposed to Origins itself using the namespace of `origins` for powers and actions.  
+If you want to use anything from Provi's Origins in your Origins datapack, simply remember that this project uses a different namespace, `proviorigins`. As opposed to Origins itself using the namespace of `origins` for powers and actions.
+
 The [data](https://github.com/Provismet/Provi-Origins/tree/1.19/src/main/resources/data) folder of this project is a datapack itself, and can work as an example if necessary. This is similarly true for (presumably) all other Origin addon mods.
 
 ## Addon Workspace Setup
