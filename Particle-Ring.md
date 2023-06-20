@@ -1,6 +1,6 @@
 [Entity Action Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Action-Types)
 
-Creates a ring of particles around the entity.
+Creates a horizontal ring of particles centred around the entity's coordinates.
 
 Type ID: `proviorigins:particle_ring`
 
