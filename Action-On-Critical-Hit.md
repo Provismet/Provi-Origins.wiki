@@ -15,7 +15,7 @@ Type ID: `proviorigins:action_on_critical_hit`
 | `bientity_condition` | [Bientity Condition Type](https://origins.readthedocs.io/en/latest/types/bientity_condition_types/) | _Optional_ | If present, the action will only execute if the condition is fulfilled. |
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:action_on_critical_hit",
     "bientity_action": {
