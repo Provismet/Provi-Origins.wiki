@@ -23,7 +23,7 @@ Type ID: `proviorigins:active_item`
 
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:active_item",
     "entity_action": {
