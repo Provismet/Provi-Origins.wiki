@@ -24,4 +24,4 @@ _Where "\<version number\>" is replaced with whatever the current working build 
 ## Troubleshooting
 If the dependency fails, it's usually because JitPack timed out when generating it - it should work fine if you just try again.
 
-If JitPack instead says that the dependency failed to generate entirely (despite the GitHub build on this project succeeding) then the reason is _usually_ due to Origins itself failing to build on JitPack. This happens occassionally as Origins has many dependencies and they do break sometimes.
+If the [JitPack page](https://jitpack.io/#provismet/provi-origins) says that the dependency failed to generate entirely (despite the GitHub build on this project succeeding) then the reason is _usually_ due to Origins itself failing to build on JitPack. This happens occassionally as Origins has many dependencies and they do break sometimes.
