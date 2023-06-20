@@ -22,7 +22,7 @@ Type ID: `proviorigins:action_on_detect_vibration`
 | `bientity_condition` | [Bientity Condition Type](https://origins.readthedocs.io/en/latest/types/bientity_condition_types/) | _optional_ | If specified the vibration will only be accepted if the bientity condition is fulfilled. |
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:action_on_detect_vibration",
     "range": 16,
