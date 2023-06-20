@@ -10,7 +10,7 @@ Type ID: `proviorigins:passenger_height`
 | `offset` | [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/) | | The distance that the passenger should be shifted by. |
 
 ## Examples
-```
+```json
 {
     "type": "proviorigins:passenger_height",
     "offset": 0.9
