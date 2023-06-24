@@ -5,7 +5,7 @@ Checks whether two entities are friendly towards each other.
 In order, this condition checks the following:
 * Are the entities attacking each other?
     * returns `false`
-* Does the [Teammate](https://github.com/Provismet/Provi-Origins/wiki/Teammate) return true for them?
+* Does the [Teammate](https://github.com/Provismet/Provi-Origins/wiki/Teammate) condition return true for them?
     * returns `true`
 * Is either entity tamed by the other?
     * returns `true`
