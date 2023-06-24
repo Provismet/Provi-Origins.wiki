@@ -3,5 +3,5 @@ Entity condition types provided by Provi's Origins.
 See the original Origins entity condition types [here](https://origins.readthedocs.io/en/latest/types/entity_condition_types/).
 
 ## List
-* [Entity In Range]
+* [Entity In Radius](https://github.com/Provismet/Provi-Origins/wiki/Entity-In-Radius)
 * [Has Team]
