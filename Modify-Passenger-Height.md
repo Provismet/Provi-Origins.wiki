@@ -2,7 +2,7 @@
 
 Creates a y-axis offset for passengers of the entity that owns the power. Effectively shifting the passenger either up or down.
 
-Type ID: `proviorigins:passenger_height`
+Type ID: `proviorigins:modify_passenger_height`
 
 ## Fields
 | Field | Type | Default | Description |
@@ -12,7 +12,7 @@ Type ID: `proviorigins:passenger_height`
 ## Examples
 ```json
 {
-    "type": "proviorigins:passenger_height",
+    "type": "proviorigins:modify_passenger_height",
     "offset": 0.9
 }
 ```
