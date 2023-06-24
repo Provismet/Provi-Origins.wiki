@@ -4,4 +4,4 @@ See the original Origins entity condition types [here](https://origins.readthedo
 
 ## List
 * [Entity In Radius](https://github.com/Provismet/Provi-Origins/wiki/Entity-In-Radius)
-* [Has Team]
+* [Has Team](https://github.com/Provismet/Provi-Origins/wiki/Has-Team)
