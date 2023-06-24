@@ -17,7 +17,7 @@
 ***
 
 ### Condition Types
-[Entity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Conditions)
+[Entity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Conditions)  
 [Bientity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Condition-Types)
 
 ***
