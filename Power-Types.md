@@ -5,12 +5,14 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 ### Regular Types
 * [Emissive](https://github.com/Provismet/Provi-Origins/wiki/Emissive)
 * [Illusioner Mirror](https://github.com/Provismet/Provi-Origins/wiki/Illusioner-Mirror)
-* [Passenger Height](https://github.com/Provismet/Provi-Origins/wiki/Passenger-Height)
 
 ### Action-Related
 * [Action On Critical Hit](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Critical-Hit)
 * [Action On Detect Vibration](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Detect-Vibration)
 * [Active Item](https://github.com/Provismet/Provi-Origins/wiki/Active-Item)
+
+### Modifying Types
+* [Modify Passenger Height](https://github.com/Provismet/Provi-Origins/wiki/Modify-Passenger-Height)
 
 ### Preventing Types
 * [Occulude Vibrations](https://github.com/Provismet/Provi-Origins/wiki/Occlude-Vibrations)
