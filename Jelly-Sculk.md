@@ -1,3 +1,5 @@
+<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/7e44a6ed-407a-408e-9b95-5d5f2af130b4) width=350>
+
 [Origin](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
 
 A jellyfish sculk creature.
