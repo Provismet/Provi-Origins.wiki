@@ -1,4 +1,4 @@
-<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/adbf6d09-bf4c-415d-8e26-b566d8153bc7 width=300>
+<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/adbf6d09-bf4c-415d-8e26-b566d8153bc7 width=350>
 
 [Origin](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
 
