@@ -1,3 +1,5 @@
+<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/49e0134b-0a4f-4005-9270-c9c25493ec04) width=350>
+
 [Origin](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
 
 A vagrant kraken strays from death, still grasping onto its remnant power.
