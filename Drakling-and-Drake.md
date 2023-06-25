@@ -1,3 +1,5 @@
+<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/dd00a611-572d-46b4-952d-2109b844ecf2 width=350>
+
 [Origin](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
 
 An emergent dragon, immature and yet brimming with potential.
