@@ -1,3 +1,5 @@
+<img align="right" src=https://github.com/Provismet/Provi-Origins/assets/17149901/04e6852b-7801-49f0-9c4f-0434b31524b2 width=350>
+
 [Origin](https://github.com/Provismet/Provi-Origins/wiki/Base-Origins)
 
 The fae live with nature, adapting to it. This creature chose the likeness of a moth.
