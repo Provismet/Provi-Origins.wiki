@@ -4,6 +4,7 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 
 ### Regular Types
 * [Emissive](https://github.com/Provismet/Provi-Origins/wiki/Emissive)
+* [Evade Projectiles](https://github.com/Provismet/Provi-Origins/wiki/Evade-Projectiles)
 * [Illusioner Mirror](https://github.com/Provismet/Provi-Origins/wiki/Illusioner-Mirror)
 
 ### Action-Related
