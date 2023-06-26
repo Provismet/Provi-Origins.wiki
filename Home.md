@@ -11,7 +11,8 @@ In short Provi's Origins adds:
 * Several new power types.
 * Several new action types.
     * Including some that are possible (but otherwise inconvenient) to create using just Origins.
-* _A_ new bientity condition.
+* Some new entity conditions.
+* Some new bientity conditions.
 * Some extra graphical assets, such as resource bars and badges.
 
 ## Why the name?
