@@ -1,3 +1,5 @@
+![Header](https://github.com/Provismet/Provi-Origins/assets/17149901/81cafeb7-0bbe-4cbb-9196-1abeb63a661d)
+
 ## Introduction
 Welcome to the Provi's Origins wiki. Provi's Origins is an addon mod for Origins that aims for more unusual or somewhat unconventional themes and ideas.  
 
