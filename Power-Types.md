@@ -10,6 +10,8 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 ### Action-Related
 * [Action On Critical Hit](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Critical-Hit)
 * [Action On Detect Vibration](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Detect-Vibration)
+* [Action On Gain Experience](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Gain-Experience)
+* [Action On Gain Level](https://github.com/Provismet/Provi-Origins/wiki/Action-On-Gain-Level)
 * [Active Item](https://github.com/Provismet/Provi-Origins/wiki/Active-Item)
 
 ### Modifying Types
