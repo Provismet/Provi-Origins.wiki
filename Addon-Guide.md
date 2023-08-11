@@ -21,6 +21,9 @@ provi_origins_version = <version number>
 ```
 _Where "\<version number\>" is replaced with whatever the current working build is, e.g. 1.3.0_
 
+### Local Maven
+At the time of writing, Origins (1.20+) itself fails to build on JitPack, this is due to ReachEntityAttributes not yet being updated to 1.20. Therefore to build off of this mod in your own workspace you'll need to clone this mod, Origins, and ReachEntityAttributes to your own computer and add them to your local Maven (there are pinned instructions for this in the Origins discord).
+
 ## Troubleshooting
 If the dependency fails, it's usually because JitPack timed out when generating it - it should work fine if you just try again.
 
