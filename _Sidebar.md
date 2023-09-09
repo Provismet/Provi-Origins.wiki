@@ -5,7 +5,7 @@
 
 ***
 
-### Regular Types
+### General Types
 [Power Types](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
 ***
