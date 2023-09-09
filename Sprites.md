@@ -12,3 +12,4 @@ See the original Origins sprites [here](https://origins.readthedocs.io/en/latest
 | Author | Sprite Location | Image |
 | :----- | :-------------- | :---: |
 | Provismet | `proviorigins:textures/gui/badge/cost.png` | [Link](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/assets/proviorigins/textures/gui/badge/cost.png) |
+| Provismet | `proviorigins:textures/gui/badge/dragon.png` | [Link](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/assets/proviorigins/textures/gui/badge/dragon.png) |
