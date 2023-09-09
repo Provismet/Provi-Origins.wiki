@@ -11,8 +11,8 @@ Type ID: `proviorigins:set_summon_max_life_ticks`
 
 ## Examples
 ```json
-{
-    "type": "proviorigins:set_summon_max_life_ticks"
+"entity_action": {
+    "type": "proviorigins:set_summon_max_life_ticks",
     "amount": -1
 }
 ```
