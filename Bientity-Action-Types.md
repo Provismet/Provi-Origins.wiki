@@ -4,5 +4,6 @@ See the original Origins bientity action types [here](https://origins.readthedoc
 
 ## List
 * [Fire Projectile](https://github.com/Provismet/Provi-Origins/wiki/Fire-Projectile)
+* [Particle Beam](https://github.com/Provismet/Provi-Origins/wiki/Particle-Beam)
 * [Status Transfer](https://github.com/Provismet/Provi-Origins/wiki/Status-Transfer)
 * [Swap Positions](https://github.com/Provismet/Provi-Origins/wiki/Swap-Positions)
