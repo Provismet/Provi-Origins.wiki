@@ -12,7 +12,7 @@ Type ID: `proviorigins:owner_bientity`
 
 ## Examples
 ```json
-{
+"entity_action": {
     "type": "origins:self_action_on_kill",
     "entity_action": {
         "type": "proviorigins:owner_bientity",
