@@ -15,11 +15,12 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 * [Active Item](https://github.com/Provismet/Provi-Origins/wiki/Active-Item)
 
 ### Modifying Types
-* [Modify Passenger Height](https://github.com/Provismet/Provi-Origins/wiki/Modify-Passenger-Height)
 * [Modify Darkness Pulse](https://github.com/Provismet/Provi-Origins/wiki/Modify-Darkness-Pulse)
+* [Modify Passenger Height](https://github.com/Provismet/Provi-Origins/wiki/Modify-Passenger-Height)
 
 ### Preventing Types
 * [Occulude Vibrations](https://github.com/Provismet/Provi-Origins/wiki/Occlude-Vibrations)
 * [Prevent Breathing](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Breathing)
 * [Prevent Critical Hits](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Critical-Hits)
+* [Prevent Portal Use](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Portal-Use)
 * [Prevent Potion Cloud](https://github.com/Provismet/Provi-Origins/wiki/Prevent-Potion-Cloud)
