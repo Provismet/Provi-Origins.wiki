@@ -16,6 +16,7 @@ See original Origins Power Types [here](https://origins.readthedocs.io/en/latest
 
 ### Modifying Types
 * [Modify Passenger Height](https://github.com/Provismet/Provi-Origins/wiki/Modify-Passenger-Height)
+* [Modify Darkness Pulse](https://github.com/Provismet/Provi-Origins/wiki/Modify-Darkness-Pulse)
 
 ### Preventing Types
 * [Occulude Vibrations](https://github.com/Provismet/Provi-Origins/wiki/Occlude-Vibrations)
