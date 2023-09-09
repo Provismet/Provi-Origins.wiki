@@ -7,6 +7,7 @@ See the original Origins entity action types [here](https://origins.readthedocs.
 * [Particle Ring](https://github.com/Provismet/Provi-Origins/wiki/Particle-Ring)
 * [Raycast Teleport](https://github.com/Provismet/Provi-Origins/wiki/Raycast-Teleport)
 * [Summon Clone](https://github.com/Provismet/Provi-Origins/wiki/Summon-Clone)
+* [Summon Minion](https://github.com/Provismet/Provi-Origins/wiki/Summon-Minion)
 
 ### Bientity Triggers
 * [Act On Closest](https://github.com/Provismet/Provi-Origins/wiki/Act-On-Closest)
