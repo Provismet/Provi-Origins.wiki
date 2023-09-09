@@ -10,3 +10,4 @@ See the Damage Type tag usage [here](https://github.com/Provismet/Provi-Origins/
 | `proviorigins:freshwater` | Damage that a saltwater animal would take should they swim in freshwater. | Armour, shields |
 | `proviorigins:kraken_soul_steal` | Having your soul drained from your body. | Armour |
 | `proviorigins:void_corrupted` | Void-themed status effects. | Armour, shields |
+| `proviorigins:crystal_beam` | Used by the crystalliser's minion for attacking others. | |
