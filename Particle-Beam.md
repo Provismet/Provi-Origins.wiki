@@ -16,7 +16,7 @@ Type ID: `proviorigins:particle_beam`
 
 ## Examples
 ```json
-"entity_action": {
+"bientity_action": {
     "type": "proviorigins:particle_beam",
     "step": 0.5,
     "actor_offset_y": 1.25,
