@@ -1,5 +1,12 @@
 This page contains guidance on how the tags from Provi's Origins are intended to be populated. This may help with creating modpacks, for example.
 
+| Table of Contents |
+| :---------------- |
+| [Items](https://github.com/Provismet/Provi-Origins/wiki/Modpack-Guidance#items) |
+| [Blocks](https://github.com/Provismet/Provi-Origins/wiki/Modpack-Guidance#blocks) |
+| [Entity Types](https://github.com/Provismet/Provi-Origins/wiki/Modpack-Guidance#entity-types) |
+| [Biomes](https://github.com/Provismet/Provi-Origins/wiki/Modpack-Guidance#biomes) |
+
 # [Items](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/items)
 ## [Common](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/items/common)
 - `proviorigins:common/hydration`
@@ -55,7 +62,7 @@ Any plant (not fungus, mushrooms are not plants) can be placed in these tags. By
 
 Note: if the plant is supposed to poison or is otherwise void/End/lily-related, then `proviorigins:voidlily/grants_corruption` should be used.
 
-# Blocks
+# [Blocks](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/blocks)
 ## [Alraune](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/blocks/alraune)
 - `proviorigins:alraune/foliage`
   - Plant blocks that the Alraune should be able to punch through.
@@ -99,7 +106,7 @@ The `large_fires` series of tags works the same as the Kraken's soul fire equiva
   - Examples: _some_ of the grass from BetterEnd qualifies for this.
     - Use your own discretion.
 
-# Entity Types
+# [Entity Types](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/entity_types)
 ## [Common](https://github.com/Provismet/Provi-Origins/tree/1.20/src/main/resources/data/proviorigins/tags/entity_types/common)
 - `proviorigins:common/can_trade`
   - Mobs that the player can trade with.
