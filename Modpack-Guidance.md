@@ -32,7 +32,7 @@ These tags should only contain flowers and flower-like items. The projectile tag
 
 These tags should contain items which hold souls, or can be reasonably assumed to do something along those themes. Each tag listed is for progressively rarer items.
 
-## Soul Carry
+### Soul Carry
 - `proviorigins:decaykraken/soul_carry`
   - Soul lanterns should be placed here.
 
