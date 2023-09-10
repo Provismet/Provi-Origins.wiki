@@ -5,7 +5,7 @@ Returns the value of the `doNaturalRegen` gamerule.
 Type ID: `proviorigins:can_natural_regen`
 
 ## Fields
-_This has no special fields, it **does** accept conditions however._
+_This has no special fields._
 
 ## Examples
 ```json
