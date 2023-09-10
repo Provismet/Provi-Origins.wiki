@@ -1,7 +1,8 @@
 ### Provi's Origins Documentation
 
 [Home](https://github.com/Provismet/Provi-Origins/wiki)  
-[Addon Guide](https://github.com/Provismet/Provi-Origins/wiki/Addon-Guide)
+[Addon Guide](https://github.com/Provismet/Provi-Origins/wiki/Addon-Guide)  
+[Modpack Guidance](https://github.com/Provismet/Provi-Origins/wiki/Modpack-Guidance)
 
 ***
 
