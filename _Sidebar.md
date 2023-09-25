@@ -20,7 +20,7 @@
 ### Condition Types
 [Entity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Entity-Conditions)  
 [Bientity Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Bientity-Condition-Types)  
-[Block Condition Type](https://github.com/Provismet/Provi-Origins/wiki/Block-Condition-Types)
+[Block Condition Types](https://github.com/Provismet/Provi-Origins/wiki/Block-Condition-Types)
 
 ***
 
