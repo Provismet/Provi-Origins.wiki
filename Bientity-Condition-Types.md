@@ -5,3 +5,4 @@ See the original Origins bientity condition types [here](https://origins.readthe
 ## List
 * [Friendly](https://github.com/Provismet/Provi-Origins/wiki/Friendly)
 * [Teammate](https://github.com/Provismet/Provi-Origins/wiki/Teammate)
+* [Can See Any](https://github.com/Provismet/Provi-Origins/wiki/Can-See-Any)
