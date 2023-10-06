@@ -1,6 +1,6 @@
 [Entity Condition Type](https://github.com/Provismet/Provi-Origins/wiki/Entity-Conditions)
 
-Checks whether or not the entity has a scoreboard team.
+Checks whether or not the entity has a [scoreboard team](https://minecraft.wiki/w/Scoreboard#Teams).
 
 Type ID: `proviorigins:has_team`
 
