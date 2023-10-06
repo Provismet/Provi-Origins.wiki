@@ -14,5 +14,5 @@ Armour and flight restrictions are disproportionately harmful to Elytrian-like o
 Drakes have unlimited flight, a "boost" ability to propel themselves forwards whilst flying, and unrestricted armour. In exchange, however, the Drake suffers a 25% armour penalty.
 
 ## Powers
-See the power list for the Drakling [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/drakling.json).  
-See the power for the Drake [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/drake.json).
+See the power list for the Drakling [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/drakling.json).  
+See the power for the Drake [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/drake.json).
