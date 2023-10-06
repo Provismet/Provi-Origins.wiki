@@ -14,4 +14,4 @@ Its main power is its ability to see the world through vibrations; the Jelly Scu
 With their ability to emit no vibrations themselves, the Jelly Sculk can safely and quickly loot Ancient Cities, potentially gaining a strong early advantage.
 
 ## Powers
-See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/jelly.json).
+See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/jelly.json).
