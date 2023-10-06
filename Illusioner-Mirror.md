@@ -1,6 +1,6 @@
 [Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
-Creates illusionary copies of an entity, centred on their position. This is very similar to the Illusioner mob.
+Creates illusionary copies of an entity, centred on their position. This is very similar to the [Illusioner](https://minecraft.wiki/w/Illusioner) mob.
 
 Type ID: `proviorigins:illusioner_mirror`
 
