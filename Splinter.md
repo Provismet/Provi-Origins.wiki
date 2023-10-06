@@ -14,4 +14,4 @@ The main ability of the Splinter is to [summon clones](https://github.com/Provis
 Combat as a Splinter is very different from normal Minecraft combat. Swapping held items to summon the right clone and using mana only as necessary can mean the difference between life and death.
 
 ## Powers
-See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/splinter.json).
+See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/splinter.json).
