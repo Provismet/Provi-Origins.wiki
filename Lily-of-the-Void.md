@@ -32,4 +32,4 @@ The Lily of the Void's difficulty upon world spawn is biome dependent. It has a 
 | Line-of-Sight Teleport | Chorus Fruit | - |
 
 ## Powers
-See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/lily_of_the_void.json).
+See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/lily_of_the_void.json).
