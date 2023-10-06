@@ -1,6 +1,6 @@
 [Power Type](https://github.com/Provismet/Provi-Origins/wiki/Power-Types)
 
-Modifies the strength of the pulsing visual effect caused by [darkness](https://minecraft.fandom.com/wiki/Darkness).
+Modifies the strength of the pulsing visual effect caused by [darkness](https://minecraft.wiki/w/Darkness).
 
 Type ID: `proviorigins:modify_darkness_pulse`
 
