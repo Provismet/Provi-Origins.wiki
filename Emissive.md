@@ -8,7 +8,7 @@ Type ID: `proviorigins:emissive`
 | Field | Type | Default | Description |
 | :---- | :--- | :------ | :---------- |
 | `light` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | | The minimum light level that the entity can appear as. (Maximum of 15 and minimum of 0.) |
-| `dynamic_light` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | `0` | Grants the entity dynamic lighting with this strength (0 - 15). (Only applies to Players, Clones, and Minions; requires LambDynamicLights.)
+| `dynamic_light` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | `0` | Grants the Player, Clone, or Minion dynamic lighting with this strength (0 - 15). (Requires [LambDynamicLights](https://github.com/LambdAurora/LambDynamicLights).)
 
 ## Examples
 ```json
