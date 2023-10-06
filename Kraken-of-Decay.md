@@ -14,4 +14,4 @@ The Kraken of Decay is amphibous, but prefers the water. Kraken players gain wat
 This origin has the most active abilities of any in the mod: with four active abilties, Kraken of Decay players must manage their resources carefully as to not make themselves vulnerable.
 
 ## Powers
-See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/kraken_of_decay.json).
+See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/kraken_of_decay.json).
