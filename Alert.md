@@ -5,4 +5,4 @@ Effect ID: `proviorigins:alert`
 Category: _beneficial_  
 Colour: `0xFFFFFF`
 
-This effect is instantly applied when Sleep ends. Alert gives you immunity to sleep and acts as a cooldown to prevent sleep from being repeatedly applied to the same entity.
+This effect is instantly applied when Sleep ends. Alert gives you immunity to Sleep and acts as a cooldown to prevent Sleep from being repeatedly applied to the same entity.
