@@ -14,4 +14,4 @@ The Faerie Moth focuses on adventure and support. It deals less damage and has l
 To aid in exploration, the Faerie Moth has access to mid-air jumps that use up Faerie Dust. They can activate slow-fall at will and are always immune to fall damage.
 
 ## Powers
-See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.19/src/main/resources/data/proviorigins/origins/fae_moth.json).
+See the power list [here](https://github.com/Provismet/Provi-Origins/blob/1.20/src/main/resources/data/proviorigins/origins/fae_moth.json).
